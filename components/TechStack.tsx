@@ -40,8 +40,8 @@ export const TechStackSection = () => {
   return (
     <>
       <div className="my-16 h-[1px] w-full bg-gradient-to-r from-transparent via-gray-300 dark:via-gray-700 to-transparent" />
-      <section className="py-24 bg-card/30 overflow-hidden">
-        <div className="container mx-auto px-6 lg:px-8 mb-12">
+      <section className="py-16 md:py-24 overflow-hidden">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

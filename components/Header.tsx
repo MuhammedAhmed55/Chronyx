@@ -15,7 +15,7 @@ export default function Header() {
 
   return (
     <Navbar>
-      <NavBody className="border border-gray-200 dark:border-gray-800 rounded-2xl shadow-lg mt-3 mx-3">
+      <NavBody className="border border-gray-200 dark:border-gray-800 rounded-2xl shadow-lg mt-3">
         <NavbarLogo />
         <NavItems items={navItems} />
         <div className="relative z-20 ml-auto flex items-center gap-3">
@@ -25,8 +25,8 @@ export default function Header() {
         </div>
       </NavBody>
       
-      <MobileNav className="border border-gray-200 dark:border-gray-800">
-        <MobileNavHeader>
+      <MobileNav className="border border-gray-200 dark:border-gray-800 rounded-2xl shadow-lg mt-3">
+        <MobileNavHeader className="pr-2">
           <NavbarLogo />
           <div className="flex items-center gap-3">
             <AnimatedThemeToggler />

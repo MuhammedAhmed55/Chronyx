@@ -51,8 +51,8 @@ export const ContactSection = () => {
     <>
       <div className="my-16 h-[1px] w-full bg-gradient-to-r from-transparent via-gray-300 dark:via-gray-700 to-transparent" />
       <section id="contact" className="py-32 bg-card/50 relative">
-      <div className="container mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 max-w-5xl mx-auto">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-16 max-w-5xl mx-auto">
           {/* Left */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -79,6 +79,11 @@ export const ContactSection = () => {
                   <a href="mailto:balochahmed2030@gmail.com" className="font-medium hover:text-primary transition-colors">
                     balochahmed2030@gmail.com
                   </a>
+                  <p>
+                  <a href="mailto:hannanqaisar08@gmail.com" className="font-medium hover:text-primary transition-colors">
+                    hannanqaisar08@gmail.com
+                  </a>
+                  </p>
                 </div>
               </div>
 

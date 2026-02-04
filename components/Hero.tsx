@@ -6,12 +6,12 @@ import { Iphone } from "@/components/ui/iphone";
 
 export const HeroSection = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-10 overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center pt-8 md:pt-10 overflow-hidden">
       {/* Subtle background gradient */}
       <div className="absolute inset-0 bg-subtle" />
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] md:w-[800px] h-[500px] md:h-[800px] bg-primary/5 rounded-full blur-3xl" />
       
-      <div className="container mx-auto px-6 lg:px-8 relative z-10">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left Column - Text Content */}
           <div className="max-w-2xl">
@@ -78,7 +78,7 @@ export const HeroSection = () => {
             className="hidden lg:flex justify-center"
           >
             <Iphone 
-              
+              videoSrc="/video.mp4"
               className="w-full max-w-xs"
             />
           </motion.div>

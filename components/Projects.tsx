@@ -40,9 +40,9 @@ const projects = [
 
 export const ProjectsSection = () => {
   return (<>
-    <div className=" mb-16 h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-800 to-transparent" />
-    <section id="projects" className="py-10 bg-card/50 relative border rounded-sm">
-      <div className="container mx-auto px-6 lg:px-8">
+    <div className="mb-16 h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-800 to-transparent" />
+    <section id="projects" className="py-16 md:py-20 relative">
+      <div className="w-full max-w-4xl mx-auto">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -64,7 +64,7 @@ export const ProjectsSection = () => {
         </motion.div>
 
         {/* Projects Grid */}
-        <div className="grid lg:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
           {projects.map((project, i) => (
             <motion.article
               key={i}
@@ -84,11 +84,11 @@ export const ProjectsSection = () => {
               </div>
 
               {/* Content */}
-              <div className="p-8">
-                <h3 className="font-display text-2xl font-semibold mb-3">
+              <div className="p-6 md:p-8">
+                <h3 className="font-display text-xl md:text-2xl font-semibold mb-3">
                   {project.title}
                 </h3>
-                <p className="text-muted-foreground mb-6">
+                <p className="text-sm md:text-base text-muted-foreground mb-6">
                   {project.description}
                 </p>
 

@@ -15,9 +15,9 @@ const founders = [
   {
     name: "Abdul Hannan",
     role: "Co-Founder & Developer",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    image: "/hannan.jpg",
     skills: ["Next.js", "Python", "Laravel", "PostgreSQL"],
-    email: "balochahmed2030@gmail.com",
+    email: "hannanqaisar08@gmail.com",
     phone: "+92 312 4527250",
     github: "#",
   },
@@ -26,23 +26,23 @@ const founders = [
 export const FoundersSection = () => {
   return (
     <>
-    <div className="mt-16  h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-800 to-transparent" />
-    <section id="about" className="py-32 relative">
-      <div className="container mx-auto px-6 lg:px-8">
+    <div className="mt-16 h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-800 to-transparent" />
+    <section id="about" className="py-16 md:py-32 relative">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center max-w-2xl mx-auto mb-20"
+          className="text-center max-w-2xl mx-auto mb-12 md:mb-20"
         >
           <span className="text-primary text-sm font-semibold uppercase tracking-wider">
             Team
           </span>
-          <h2 className="font-display text-4xl lg:text-5xl font-bold mt-3 mb-6">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-6">
             Meet the founders
           </h2>
-          <p className="text-muted-foreground text-lg">
+          <p className="text-muted-foreground text-base md:text-lg">
             Passionate developers based in Lahore, Pakistan. We work remotely 
             with clients worldwide.
           </p>

@@ -37,8 +37,8 @@ const services = [
 
 export const ServicesSection = () => {
   return (
-    <section id="services" className="py-15 relative">
-      <div className="container mx-auto px-6 lg:px-8">
+    <section id="services" className="py-16 md:py-20 relative">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Divider Line */}
         <div className="mb-16 h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-800 to-transparent" />
         
